@@ -1,12 +1,12 @@
 <!-- SHORT_DESCRIPTION_START -->
 Do Revit para PDF, DWG, DGN, DWF, NWC, IFC e imagens.
 <!-- SHORT_DESCRIPTION_END -->
-O ProSheets é um suplemento para o Autodesk Revit que permite exportar vistas e folhas em lote para PDF, DWG, DGN, DWF, NWC, IFC e imagens (JPEG, PNG, TIFF, etc.).
+O ProSheets é um complemento para o Autodesk Revit que permite exportar vistas e folhas em lote para PDF, DWG, DGN, DWF, NWC, IFC e imagens (JPEG, PNG, TIFF, etc.).
 
 ### Principais funcionalidades
 - Exporte do Revit para PDF, DWG, DGN, DWF, NWC, IFC e imagens.
 - Exporte com um nome de ficheiro personalizado, criado com parâmetros do Revit ou parâmetros personalizados (por exemplo, nomeDaFolha-númeroDaFolha.pdf).
-- Guarde os nomes de ficheiro personalizados e as definições de exportação em perfis.
+- Guarde as regras de nomenclatura dos ficheiros e as definições de exportação em perfis.
 - Deteção automática do tamanho do papel.
 - Deteção automática da orientação (vertical e horizontal).
 
@@ -17,8 +17,8 @@ O ProSheets é um suplemento para o Autodesk Revit que permite exportar vistas e
 - Combine diferentes tamanhos e orientações de papel num único documento PDF.
 - Ordene os desenhos ao combiná-los num único documento PDF.
 - [Premium]* Agende exportações.
-- [Premium]* Exporte diretamente para o Autodesk Forma.
-- [Premium]* Vincule imagens ao exportar ficheiros DWG (as imagens podem ser incorporadas como objetos OLE em vez de referências externas).
+- [Premium]* Exporte diretamente para o Autodesk Forma Document Management.
+- [Premium]* Incorpore imagens como objetos OLE nos ficheiros DWG durante a exportação, em vez de as manter como referências externas.
 
 (*) [Atualize para Premium](https://diroots.com/revit-plugins/quote-request/)
 
