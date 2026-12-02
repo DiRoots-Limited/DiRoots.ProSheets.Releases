@@ -17,7 +17,7 @@ ProSheets 是一款 Autodesk Revit 外掛程式，可將視圖和圖紙批次匯
 - 將不同的紙張尺寸和方向合併到一個 PDF 文件中。
 - 將圖面合併為單一 PDF 文件時進行排序。
 - [Premium]* 排程匯出。
-- [Premium]* 直接匯出至 Autodesk Forma。
+- [Premium]* 直接匯出至 Autodesk Forma Document Management。
 - [Premium]* 匯出 DWG 檔案時綁定影像（可將影像嵌入為 OLE 物件，而不使用外部參考）。
 
 (*) [升級至 Premium](https://diroots.com/revit-plugins/quote-request/)

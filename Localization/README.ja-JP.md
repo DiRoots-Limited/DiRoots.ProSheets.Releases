@@ -17,7 +17,7 @@ ProSheets は、ビューとシートを PDF、DWG、DGN、DWF、NWC、IFC、お
 - 異なる用紙サイズと方向を 1 つの PDF 文書に結合。
 - 複数の図面を 1 つの PDF 文書に結合する際に順序を指定。
 - [Premium]* エクスポートをスケジュール。
-- [Premium]* Autodesk Forma へ直接エクスポート。
+- [Premium]* Autodesk Forma Document Management へ直接エクスポート。
 - [Premium]* DWG ファイルのエクスポート時に画像をバインド（外部参照ではなく OLE オブジェクトとして画像を埋め込み可能）。
 
 (*) [Premium にアップグレード](https://diroots.com/revit-plugins/quote-request/)

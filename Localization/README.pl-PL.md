@@ -17,7 +17,7 @@ ProSheets to wtyczka do Autodesk Revit umożliwiająca zbiorczy eksport widoków
 - Łączenie różnych rozmiarów i orientacji papieru w jednym dokumencie PDF.
 - Ustalanie kolejności rysunków podczas łączenia ich w pojedynczy dokument PDF.
 - [Premium]* Planowanie eksportów.
-- [Premium]* Eksport bezpośrednio do Autodesk Forma.
+- [Premium]* Eksport bezpośrednio do Autodesk Forma Document Management.
 - [Premium]* Dołączanie obrazów podczas eksportowania plików DWG (obrazy można osadzać jako obiekty OLE zamiast odwołań zewnętrznych).
 
 (*) [Przejdź na Premium](https://diroots.com/revit-plugins/quote-request/)

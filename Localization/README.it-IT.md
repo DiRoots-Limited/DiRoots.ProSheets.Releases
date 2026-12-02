@@ -17,7 +17,7 @@ ProSheets è un plugin per Autodesk Revit che consente di esportare in batch vis
 - Unione di formati e orientamenti carta diversi in un unico documento PDF.
 - Ordinamento dei disegni durante l'unione in un unico documento PDF.
 - [Premium]* Pianificazione delle esportazioni.
-- [Premium]* Esportazione diretta in Autodesk Forma.
+- [Premium]* Esportazione diretta in Autodesk Forma Document Management.
 - [Premium]* Collegamento delle immagini durante l'esportazione di file DWG (le immagini possono essere incorporate come oggetti OLE anziché come riferimenti esterni).
 
 (*) [Passa a Premium](https://diroots.com/revit-plugins/quote-request/)
