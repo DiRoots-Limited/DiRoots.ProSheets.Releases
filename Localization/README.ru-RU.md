@@ -17,7 +17,7 @@ ProSheets — это плагин для Autodesk Revit, предназначе�
 - Объединение разных размеров и ориентаций бумаги в одном документе PDF.
 - Упорядочивание чертежей при их объединении в один документ PDF.
 - [Premium]* Экспорт по расписанию.
-- [Premium]* Прямой экспорт в Autodesk Forma.
+- [Premium]* Прямой экспорт в Autodesk Forma Document Management.
 - [Premium]* Внедрение изображений при экспорте файлов DWG (изображения можно встроить как объекты OLE вместо внешних ссылок).
 
 (*) [Перейти на Premium](https://diroots.com/revit-plugins/quote-request/)

@@ -17,7 +17,7 @@ ProSheets 是一款 Autodesk Revit 插件，可将视图和图纸批量导出为
 - 将不同的纸张尺寸和方向合并到一个 PDF 文档中。
 - 将图纸合并为一个 PDF 文档时对其进行排序。
 - [Premium]* 定时导出。
-- [Premium]* 直接导出到 Autodesk Forma。
+- [Premium]* 直接导出到 Autodesk Forma Document Management。
 - [Premium]* 导出 DWG 文件时绑定图像（可将图像嵌入为 OLE 对象，而不是使用外部参照）。
 
 (*) [升级到 Premium](https://diroots.com/revit-plugins/quote-request/)

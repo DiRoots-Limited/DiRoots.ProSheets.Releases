@@ -17,7 +17,7 @@ ProSheets는 뷰와 시트를 PDF, DWG, DGN, DWF, NWC, IFC 및 이미지(JPEG, P
 - 서로 다른 용지 크기와 방향을 하나의 PDF 문서로 결합.
 - 도면을 하나의 PDF 문서로 결합할 때 순서 지정.
 - [Premium]* 내보내기 예약.
-- [Premium]* Autodesk Forma로 직접 내보내기.
+- [Premium]* Autodesk Forma Document Management로 직접 내보내기.
 - [Premium]* DWG 파일 내보내기 시 이미지 바인딩(외부 참조 대신 OLE 개체로 이미지 삽입 가능).
 
 (*) [Premium으로 업그레이드](https://diroots.com/revit-plugins/quote-request/)
