@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "[Beta] Connect AI apps - MCP"
+title: "Connect AI apps - MCP"
 parent: ProSheets
 nav_order: 6
 nav_sections:
@@ -14,7 +14,7 @@ nav_sections:
     anchor: for-it-administrators
 ---
 
-# [Beta] Connect AI apps - MCP
+# Connect AI apps - MCP
 {: .no_toc }
 
 Through MCP (Model Context Protocol), you can connect an AI app such as Claude or ChatGPT to ProSheets. In your own words, ask it to find, export, or schedule exports of sheets and views in the open Revit model. For example: "Export sheets A101 and A102 to PDF". Before running a plan, review the selected sheets and views, the destination, and any warnings about overwrites, uploads, or schedules. Keep approval prompts enabled in your AI app where available.
