@@ -1,19 +1,37 @@
 ---
 layout: default
 title: Getting Started
+description: "Install ProSheets for Autodesk Revit, export your first PDF, compare Free and Premium, and troubleshoot common problems."
 nav_order: 2
 nav_sections:
   - title: "Download"
     anchor: download
+  - title: "System requirements"
+    anchor: system-requirements
   - title: "Install"
     anchor: install
+  - title: "Your first export"
+    anchor: your-first-export
+  - title: "Free vs Premium"
+    anchor: free-vs-premium
+  - title: "Updates"
+    anchor: updates
+  - title: "Uninstall"
+    anchor: uninstall
+  - title: "Troubleshooting"
+    anchor: troubleshooting
+  - title: "Next steps"
+    anchor: next-steps
 ---
 
 # Getting Started
 {: .no_toc }
 
-Use this guide to install, update, and uninstall ProSheets.
+Install ProSheets and export one Revit sheet to PDF. Already installed? [Start your first export](#your-first-export).
 {: .fs-6 .fw-300 }
+
+ProSheets 2.6.0 · Updated 13 December 2026 · [IT deployment guide](it-administration.html)
+{: .text-small .text-grey-dk-100 }
 
 ## Table of contents
 {: .no_toc .text-delta }
@@ -25,41 +43,37 @@ Use this guide to install, update, and uninstall ProSheets.
 
 ## Download
 
-Download the [latest version of ProSheets](https://diroots.com/revit-plugins/revit-to-pdf-dwg-dgn-dwf-nwc-ifc-and-images-with-prosheets/).
+[Download ProSheets](https://diroots.com/revit-plugins/revit-to-pdf-dwg-dgn-dwf-nwc-ifc-and-images-with-prosheets/){: .btn .btn-di-orange }
 
+## System requirements
+
+- **Revit 2018–2027** on a [supported version of Windows](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/System-requirements-for-Autodesk-Revit-products.html).
+- **Administrator permissions** to install ProSheets for all users on the computer.
+- **Internet access** for license validation and free export tracking. See [offline environments](FAQs.html#special-case-offline-environments) for exceptions.
+
+**Do I need PDF24?** The installer includes a compatible version. You do not need to install it separately. If you have ProSheets Premium and Revit 2022 or later, you can use **Revit Native** for PDF export and skip PDF24 during silent installation.
+{: .note }
 
 ## Install
 
-### Compatibility
-- Revit 2018 to 2027.
-- Use a Windows version supported by your Revit release. See [Autodesk's system requirements](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-Autodesk-Revit-products.html).
+### Standard installation
 
-### Prerequisites
-- Admin permissions.
-- PDF24 (the compatible version will be installed automatically. Don’t install it manually).
+1. Run the ProSheets installer.
+2. Select the Revit versions you use and click **Install**.
 
-ProSheets is installed for all users on the machine. Its add-in files are stored in `%ProgramData%\Autodesk\Revit\Addins\<Revit version>\`, and for Revit 2027 and newer in `%ProgramFiles%\Autodesk\Revit\Addins\<Revit version>\`.
-{: .note }
+   ![Select Revit versions in the ProSheets installer](../assets/images/PS-Install.gif)
 
-### Standard Installation
+3. When installation finishes, click **Finish**.
 
-This method is intended for users with administrator permissions who want to install ProSheets on one computer.
+   ![Completed installation with the Finish button](../assets/images/PS-Complete.png)
 
-1. Run ProSheets installer.
+4. Restart your computer. Open a Revit project and look for ProSheets on the **ProSheets** or **DiRootsOne** ribbon tab. To change its location, see [Ribbon tab placement](ui-components/settings.html#ribbon-tab-placement).
 
-2. Select the Revit versions and click 'Install'.
+[Export your first PDF →](#your-first-export)
 
-   ![ProSheets Installation First Step](../assets\images\PS-Install.gif)
+### Silent installation
 
-3. Wait for the installation to complete and click 'Finish'.
-
-   ![ProSheets Installation Finish](../assets\images\PS-Complete.png)
-
-4. Restart your computer to complete the installation.
-
-### Silent Installation
-
-This method is intended for IT administrators who want to deploy ProSheets to multiple computers.
+For deployment to multiple computers, replace `<installer-name>` with the installer name. See [IT administration](it-administration.html) for installation paths, network access and update settings.
 
 - Install for all compatible Revit versions.
 
@@ -67,7 +81,7 @@ This method is intended for IT administrators who want to deploy ProSheets to mu
   <installer-name>.exe /i // /qn accept_eula=1
   ```
 
-- Disable automatic check for update (i.e., users won’t be prompted to install updates).
+- Disable automatic update checks. Users will no longer receive update prompts.
 
   ```cmd
   <installer-name>.exe /i // /qn accept_eula=1 UPDATER="FALSE"
@@ -86,56 +100,92 @@ This method is intended for IT administrators who want to deploy ProSheets to mu
   <installer-name>.exe /i // /qn accept_eula=1 INSTALL_PDF24=""
   ```
 
+## Your first export
+
+Open a project with at least one sheet. For this test, use a sheet from the main model and an empty local folder.
+
+1. **[Selection](ui-components/selection-tab.html)** — Select the checkbox beside one sheet. Note its sheet number and click **Next**.
+2. **[Formats](ui-components/formats-tab.html#pdf-settings)** — Select only **PDF**. In the PDF settings, choose **PDF24** or, if eligible, **Revit Native**. Select **Create separate files** and click **Next**.
+3. **[Create](ui-components/Create-tab.html#export-location)** — Select **Local**, open the **Local** tab and browse to your folder using **…**. Check the file name, paper size and orientation in the queue, then click **Create**.
+
+When you see **Export completed**, click **Open Folder**. Open the PDF and check the sheet number, orientation and title block. If the sheet is cropped, review [paper size and orientation](ui-components/Create-tab.html#paper-size-and-orientation).
+
+<details>
+<summary>Watch the steps in ProSheets</summary>
+<p>Choose sheets or views</p>
+<img loading="lazy" src="../assets/images/GIFs/Selection/PS-RadioButton.gif" alt="Switch between Revit sheets and views in Selection">
+<p>Select the export format</p>
+<img loading="lazy" src="../assets/images/GIFs/FileFormats/PS-SelectFormat.gif" alt="Choose output formats on the Formats tab">
+<p>Review the export results and retry any failures</p>
+<img loading="lazy" src="../assets/images/GIFs/Export/PS-Export-Retry.gif" alt="Check export results and retry failed items">
+</details>
+
+## Free vs Premium
+
+| Feature | Free | Premium |
+|:---|:---|:---|
+| Monthly exports per user, across all formats | 150 | Unlimited |
+| PDF24 | Yes | Yes |
+| Native PDF export in Revit 2022 or later | No | Yes |
+| Combine PDFs by group | No | Yes |
+| Export from linked models | No | Yes |
+| Schedule exports | No | Yes |
+
+[Compare plans and request a quote](https://diroots.com/revit-plugins/revit-to-pdf-dwg-dgn-dwf-nwc-ifc-and-images-with-prosheets/)
+
+## Updates
+
+When you close Revit, ProSheets checks for updates if a check is due. If an update is available, choose to install it now or ask for a reminder tomorrow.
+
+![ProSheets update prompt](../assets/images/updater-default.png)
+
+### Updater settings
+
+By default, ProSheets checks every two days. You can change the frequency and download folder. To check once a year, set the interval to **365 days**. To disable checks during deployment, use the [silent installation option](#silent-installation).
+
+For machine-wide settings, see [IT administration](it-administration.html#manage-updates).
+
+Please update ProSheets before contacting support. Support is only available for the latest version.
+{: .important }
+
 ## Uninstall
 
-### Using the installer User Interface
+### Using the installer
+{: #using-the-installer-user-interface }
 
-1. Run ProSheets installer.
+1. Run the ProSheets installer.
+2. Click **Remove**.
 
-2. Select and click 'Remove'.
+   ![Remove ProSheets using the installer](../assets/images/PS-Remove.gif)
 
-   ![ProSheets Uninstall](../assets\images\PS-Remove.gif)
+3. When removal finishes, click **Finish**.
 
-3. Wait for the uninstallation to complete, then click 'Finish'.
-
-PDF24 is not removed when you uninstall ProSheets. Uninstall PDF24 separately if you no longer need it.
+PDF24 remains installed. Remove it separately if you no longer need it.
 {: .note }
 
 ### Using the installer silently
-
-Uninstall ProSheets without user interaction.
 
 ```cmd
 <installer-name>.exe /x // /qn
 ```
 
-### From the control panel
+### Using Windows Control Panel
+{: #from-the-control-panel }
 
-1. In the search box on the taskbar, type Control Panel and select it from the results.
+Open **Control Panel → Programs → Programs and Features**. Right-click **ProSheets**, select **Uninstall** or **Uninstall/Change** and follow the prompts.
 
-2. Select Programs > Programs and Features.
+## Troubleshooting
 
-3. Press and hold (or right-click) on the program you want to remove and select Uninstall or Uninstall/Change. Then follow the directions on the screen.
+| Symptom | What to check |
+|:---|:---|
+| ProSheets is missing from the ribbon | Confirm that you selected this Revit version during installation. Check [ribbon placement](ui-components/settings.html#ribbon-tab-placement) and restart Revit. |
+| No PDF appears in the folder | Check **Progress** in the queue, then review the [PDF24 printer settings](FAQs.html#why-i-cant-see-the-pdfs-being-created-in-the-output-location). |
+| One or more rows failed | Read the note beside each failed row, correct the issue and [retry the export](ui-components/Create-tab.html#export-results-and-retry). |
+| ProSheets reports no internet connection | Check [network access and licensing](FAQs.html#why-does-prosheets-show-no-internet-connection). |
 
-## Updates
+## Next steps
 
-ProSheets includes an updater to help you keep it up to date. 
-The updater will:
-- notify you whenever a new version is released (the action is triggered on Revit close event).
-- ask you to install now or to remind you tomorrow.
-
-![ProSheets Updater UI](../assets/images/updater-default.png)
-
-### Updater Settings
-
-The updater checks for updates every two days by default. You can change the frequency and download folder.
-
-By default, update checks cannot be disabled in the updater settings. To check less often, set the frequency to 365 days.
-{: .tip }
-
-**Pro Tip for IT administrators:** To change how often ProSheets checks for updates across the machine, edit `%ProgramData%\ProSheets\Settings\updater.ini` and change `CheckFrequency=2` to `CheckFrequency=365`.
-{: .tip }
-
-We recommend keeping ProSheets up to date. Support is not provided for outdated versions.
-{: .important }
-
+- [Build file names from Revit parameters](ui-components/selection-tab.html#custom-file-name) and [save your settings in a profile](ui-components/Profiles.html).
+- [Prepare a drawing package or schedule a weekly export](workflows.html).
+- [Connect an AI app](ui-components/connect-ai-apps.html) in Revit 2025 or later.
+- [Watch video tutorials](english-tutorials.html) or [browse the FAQs](FAQs.html).

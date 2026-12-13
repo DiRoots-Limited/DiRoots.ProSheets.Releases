@@ -102,6 +102,9 @@ For example, you can find Views by:
 
 ## Export from linked models
 
+**Save the main model before exporting.** ProSheets may close it without saving changes. This applies to NWC, IFC, and image exports, linked models with nested links or a link back to the main model, and all exports in Revit 2020 and older. Before a manual export, ProSheets asks first. Keep "Reopen the file after exporting" selected to open the main model again when the export is done. When an export requires closing the main model, that model must have a saved location so ProSheets can reopen it.
+{: .warning }
+
 ProSheets can export sheets and views from the Revit models linked into the main model (premium feature), together with the main model's own sheets and views, without manually opening each model.
 
 Steps:
@@ -117,9 +120,6 @@ Steps:
 - Sheets and views from linked models cannot be saved in a View/Sheet Set.
 - The linked models must be loaded and available. A linked cloud model needs you to be signed in to your Autodesk account.
 - Scheduled exports can include linked models (see [Linked models in scheduled exports](Create-tab.html#linked-models-in-scheduled-exports)).
-
-For some exports ProSheets has to close the main model to export from its linked models: NWC, IFC, and image exports, linked models with nested links or a link back to the main model, and all exports in Revit 2020 and older. Before a manual export, ProSheets asks first. Nothing is saved, so any unsaved changes are lost. Keep "Reopen the file after exporting" selected to open the main model again when the export is done. When an export requires closing the main model, that model must have a saved location so ProSheets can reopen it.
-{: .important }
 
 ---
 
